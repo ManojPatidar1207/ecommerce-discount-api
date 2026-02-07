@@ -28,7 +28,7 @@ A Next.js-based e-commerce backend API with an intelligent discount system that 
 
 1. Clone the repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ManojPatidar1207/ecommerce-discount-api
 cd ecommerce-discount-api
 ```
 
